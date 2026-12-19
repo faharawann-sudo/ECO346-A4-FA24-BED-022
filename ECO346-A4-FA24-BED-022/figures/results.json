@@ -1,0 +1,298 @@
+{
+ "k": 22,
+ "focus": "north waziristan (122)",
+ "hh_in_file": 19556,
+ "hh_missing_remit": 19,
+ "n_districts": 126,
+ "map_units": 133,
+ "map_units_with_value": 126,
+ "lt50_used": 7,
+ "lt50_file": 7,
+ "zero_share": 43,
+ "lt50_list": "Awaran (46), Duki (37), Gwadar (49), Kohlu (44), Lasbela (43), Shaheed Sikandar Abad (37), Sherani (26)",
+ "zero_list": "Badin (n=160), Dadu (n=104), Ghotki (n=178), Hyderabad (n=232), Jacobabad (n=122), Jamshoro (n=85), Karachi Malir (n=153), Karachi South (n=211), Karachi West (n=261), Korangi (n=164), Larkana (n=165), Nowshero Feroze (n=136), Sanghar (n=165), Shikarpur (n=118), Sujawal (n=94), Sukkur (n=134), Tando Allah Yar (n=88), Tando Muhammad Khan (n=103), Tharparkar (n=131), Thatta (n=120), Umer Kot (n=94), Awaran (n=46), Barkhan (n=64), Dera Bugti (n=69), Duki (n=37), Gwadar (n=49), Harnai (n=55), Jaffarabad (n=79), Kachhi/ Bolan (n=64), Kech/Turbat (n=89), Kharan (n=71), Khuzdar (n=96), Kohlu (n=44), Lasbela (n=43), Loralai (n=66), Nasirabad/ Tamboo (n=79), Qilla Saifullah (n=62), Shaheed Sikandar Abad (n=37), Sherani (n=26), Sibbi (n=76), Sohbatpur (n=50), Washuk (n=67), Ziarat (n=69)",
+ "max_share": "Hangu 37.7",
+ "median_share": 1.9,
+ "quantile_bins": [
+  0.0,
+  0.771,
+  3.619,
+  9.57,
+  37.683
+ ],
+ "quantile_raw_percentiles": [
+  0.0,
+  0.771,
+  3.619,
+  9.57,
+  37.683
+ ],
+ "quantile_counts": [
+  43,
+  8,
+  25,
+  25,
+  25
+ ],
+ "own_bins_upper": [
+  0.0,
+  2.0,
+  5.3,
+  11.8,
+  38.0
+ ],
+ "fj_bins_upper": [
+  2.746,
+  8.39,
+  15.844,
+  25.892,
+  37.683
+ ],
+ "fj_counts": [
+  71,
+  28,
+  16,
+  6,
+  5
+ ],
+ "own_counts": {
+  "0.0": 43,
+  "1.0": 21,
+  "2.0": 21,
+  "3.0": 20,
+  "4.0": 21
+ },
+ "province_shares": {
+  "1": 12.7,
+  "2": 5.6,
+  "3": 0.3,
+  "4": 0.4
+ },
+ "province_shares_named": {
+  "Khyber Pakhtunkhwa": 12.7,
+  "Punjab (with Islamabad)": 5.6,
+  "Sindh": 0.3,
+  "Balochistan": 0.4
+ },
+ "prov_code_matches_map": true,
+ "common_scale_max": 38.0,
+ "biggest_gap_above": [
+  {
+   "district": "Hangu",
+   "share": 37.7,
+   "prov_share": 12.7,
+   "n_hh": 87.0
+  },
+  {
+   "district": "Gujrat",
+   "share": 29.1,
+   "prov_share": 5.6,
+   "n_hh": 255.0
+  },
+  {
+   "district": "Kurram",
+   "share": 36.1,
+   "prov_share": 12.7,
+   "n_hh": 65.0
+  },
+  {
+   "district": "Swat",
+   "share": 30.0,
+   "prov_share": 12.7,
+   "n_hh": 132.0
+  },
+  {
+   "district": "Lower Dir",
+   "share": 27.8,
+   "prov_share": 12.7,
+   "n_hh": 170.0
+  }
+ ],
+ "zero_vs_prov": [
+  {
+   "district": "Badin",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Dadu",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Ghotki",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Hyderabad",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Jacobabad",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Jamshoro",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Karachi Malir",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Karachi South",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Karachi West",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Korangi",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Larkana",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Nowshero Feroze",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Sanghar",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Shikarpur",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Sujawal",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Sukkur",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Tando Allah Yar",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Tando Muhammad Khan",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Tharparkar",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Thatta",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Umer Kot",
+   "prov_share": 0.3
+  },
+  {
+   "district": "Awaran",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Barkhan",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Dera Bugti",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Duki",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Gwadar",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Harnai",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Jaffarabad",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Kachhi/ Bolan",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Kech/Turbat",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Kharan",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Khuzdar",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Kohlu",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Lasbela",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Loralai",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Nasirabad/ Tamboo",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Qilla Saifullah",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Shaheed Sikandar Abad",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Sherani",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Sibbi",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Sohbatpur",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Washuk",
+   "prov_share": 0.4
+  },
+  {
+   "district": "Ziarat",
+   "prov_share": 0.4
+  }
+ ],
+ "focus_share": 23.791,
+ "focus_n_used": 74,
+ "focus_n_file": 74,
+ "focus_fj_class": 4,
+ "focus_own_class": 4,
+ "focus_prov_share": 12.7,
+ "focus_neff": 35.7,
+ "focus_unweighted_recv": 15,
+ "ci_median_width": 7.1,
+ "ci_width_lt50_median": 9.8,
+ "ci_width_ge200_median": 4.0,
+ "interval_spans_2plus_classes": 116,
+ "interval_spans_3plus_classes": 34
+}
